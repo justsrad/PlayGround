@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "WebFetch(domain:clerk.com)",
+      "Bash(npm install:*)"
+    ]
+  }
+}
